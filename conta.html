@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>login</title>
+</head>
+<body>
+
+    <style>
+        :root {
+  --color-primary: #00d6cb;
+  --color-muted: #ada5b4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  background: linear-gradient(#181624, #000000);
+  color: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+/* FUNDO */
+.blob,
+.orbit {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: 1;
+}
+
+.blob {
+  width: 85vw;
+  max-width: 550px;
+  aspect-ratio: 1 / 1;
+  opacity: 0.25;
+  background: radial-gradient(circle, var(--color-primary), transparent 70%);
+  border-radius: 50%;
+}
+
+@keyframes spin {
+  100% { rotate: 1turn; }
+}
+
+.orbit {
+  width: 95vw;
+  aspect-ratio: 1 / 1;
+  border: 2px solid rgb(255 255 255 / 5%);
+  border-radius: 50%;
+  animation: spin 50s linear infinite;
+}
+
+.orbit::before,
+.orbit::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: #3dffdf;
+}
+
+.orbit::before {
+  top: 50%;
+  left: -9px;
+  width: 18px;
+}
+
+.orbit::after {
+  top: 50%;
+  right: -12px;
+}
+
+/* LOGIN */
+.login {
+  position: relative;
+  z-index: 2;
+  background: rgb(0 0 0 / 10%);
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  padding: 72px 32px 48px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 2px solid rgb(255 255 255 / 10%);
+}
+
+.login img {
+  width: 108px;
+  margin-bottom: 42px;
+}
+
+.login h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.login h3 {
+  color: var(--color-muted);
+  font-size: 13px;
+  margin-bottom: 42px;
+}
+
+.login form {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.login :is(input, button) {
+  height: 52px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 6px;
+}
+
+.textbox {
+  position: relative;
+}
+
+.textbox label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  translate: 0 -50%;
+  pointer-events: none;
+  color: var(--color-muted);
+  transition: 0.3s;
+}
+
+.textbox input {
+  width: 100%;
+  padding-top: 10px;
+  background: rgb(255 255 255 / 4%);
+  outline: none;
+  color: inherit;
+}
+
+.textbox input:focus {
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.textbox input:is(:focus, :not(:invalid)) ~ label {
+  scale: 0.725;
+  translate: 0 -112%;
+}
+
+.login button {
+  color: #f9f9f9;
+  background: var(--color-primary);
+  cursor: pointer;
+}
+
+.login p {
+  margin-top: 48px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.login a {
+  font-size: 14px;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.btn-home {
+  display: block;
+  width: 100%;
+  height: 52px;
+  margin-top: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+  background: transparent;
+
+  transition: 0.3s;
+}
+
+.btn-home:hover {
+  background: var(--color-primary);
+  color: #000;
+}
+
+
+    </style>
+
+    <img src="blob.svg" class="blob"/>
+    <div class="orbit"></div>
+    <div class="login">
+        <img src="img/logo_trial.png"/>
+        <h2>Bem-vindo de volta!</h2>
+        <h3>Faça login na sua conta</h3>
+       <form class="form">
+  <div class="textbox">
+    <input required type="email" />
+    <label>Email</label>
+  </div>
+
+  <div class="textbox">
+    <input required type="password" />
+    <label>Senha</label>
+  </div>
+
+  <button type="submit" class="btn">Login</button>
+  <a href="index.html" class="btn-home">← Voltar para a página inicial</a>
+
+</form>
+
+        <a>Esqueceu sua senha?</a>
+        <p class="footer">Não tem uma conta?
+        <a>Registre-se</a></p>
+    </div>
+</body>
+</html>

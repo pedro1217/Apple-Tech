@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - AppleTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR PADRÃO -->
+    <div class="navbar">
+    <div class="header-inner-content">
+        <h1 class="Logo">Apple<span>Tech</span></h1>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produto.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="conta.html">Conta</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-icon-container">
+            <img src="img/carrinho-de-compras.png" alt="Carrinho">
+            <img src="img/menu-principal.png" class="menu-button" alt="Menu">
+        </div>
+    </div>
+</div>
+
+    <style>
+        /* PRODUTOS */
+.produtos {
+    background: #fff;
+    padding: 4rem 0;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+/* CARD */
+.produto-card {
+    background: #fafafa;
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGEM */
+.produto-card img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+}
+
+/* TEXTO */
+.produto-desc {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+.produto-preco {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 1rem 0;
+    color: #000;
+}
+
+/* BOTÃO */
+.btn-carrinho {
+    background: #00e6bf;
+    color: #fff;
+    border: none;
+    padding: 0.7rem;
+    width: 100%;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-carrinho:hover {
+    background: #1ef3fa;
+    transform: scale(1.03);
+}
+
+    </style>
+
+    <!-- PRODUTOS -->
+    <section class="produtos">
+        <div class="header-inner-content">
+
+            <h2 class="titulo-centro">Nossos Produtos</h2>
+
+            <div class="produtos-grid">
+
+                <!-- PRODUTO -->
+                <div class="produto-card">
+                    <img src="img/celular5.jpg" alt="Smartphone">
+                    <h3>Apple iPhone 16 pro</h3>
+                    <p class="produto-desc">Alto desempenho e design moderno.</p>
+                    <span class="produto-preco">R$ 4.499,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="produto-card">
+                    <img src="img/iphone 17 pro max.jpg" alt="Smartphone">
+                    <h3>Apple iPhone 17 Pro Max</h3>
+                    <p class="produto-desc">Alto desempenho e design moderno.</p>
+                    <span class="produto-preco">R$ 8.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+                
+                <div class="produto-card">
+                    <img src="img/99999.jpg" alt="Notebook">
+                    <h3>Apple 2025 Macbook Air</h3>
+                    <p class="produto-desc">Potência para trabalho e estudos.</p>
+                    <span class="produto-preco">R$ 7.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+                
+                <div class="produto-card">
+                    <img src="img/6.jpg" alt="Notebook" alt="Notebook">
+                    <h3>Apple Macbook Pro</h3>
+                    <p class="produto-desc">Potência para trabalho e estudos.</p>
+                    <span class="produto-preco">R$ 15.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+                
+                <div class="produto-card">
+                    <img src="img/pro.jpg" alt="Fone">
+                    <h3>Apple AirPods max</h3>
+                    <p class="produto-desc">Alto desempenho para escutar musicas.</p>
+                    <span class="produto-preco">R$ 4.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+                
+                <div class="produto-card">
+                    <img src="img/ipod.jpg" alt="Notebook">
+                    <h3>Apple iPod</h3>
+                    <p class="produto-desc">Potência para trabalho e Alto desempenho.</p>
+                    <span class="produto-preco">R$ 1.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+                
+                <div class="produto-card">
+                    <img src="img/Ultra.jpg" alt="Notebook">
+                    <h3>Apple Watch Ultra 3</h3>
+                    <p class="produto-desc">Alta qualidade para atividades ao ar livre.</p>
+                    <span class="produto-preco">R$ 3.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+                
+                <div class="produto-card">
+                    <img src="img/vision.jpg" alt="Notebook">
+                    <h3>Apple Vision Pro</h3>
+                    <p class="produto-desc">Alta qualidade para entretenimento imersivo.</p>
+                    <span class="produto-preco">R$ 20.999,00</span>
+                    <button class="btn-carrinho">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+   
+    <footer>
+    <p>&copy; 2023 - Todos os direitos reservados</p>
+</footer>
+
+
+<script>
+const menuButton = document.querySelector('.menu-button');
+const menu = document.querySelector('.menu');
+
+menuButton.addEventListener('click', () => {
+    menu.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>

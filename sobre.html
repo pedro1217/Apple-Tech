@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Sua Loja de Eletrônicos</title>
+    <link rel="stylesheet" href="style.css"> <!-- Se tiver um arquivo CSS -->
+</head>
+<body>
+
+    <div class="navbar">
+    <div class="header-inner-content">
+        <h1 class="Logo">Apple<span>Tech</span></h1>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produto.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="conta.html">Conta</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-icon-container">
+            <img src="img/carrinho-de-compras.png" alt="Carrinho">
+            <img src="img/menu-principal.png" class="menu-button" alt="Menu">
+        </div>
+    </div>
+</div>
+
+<style>
+  /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #020202;
+    color: #333;
+}
+
+/* CONTAINER PADRÃO */
+.header-inner-content {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* NAVBAR */
+/* MENU MOBILE - PADRÃO DO SITE */
+.menu-button {
+    display: none;
+    cursor: pointer;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    nav {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #000;
+        display: none;
+        z-index: 99;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    .menu-button {
+        display: block;
+    }
+}
+
+
+/* ÍCONES */
+.nav-icon-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-icon-container button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* MENU MOBILE */
+.menu-button {
+    display: none;
+}
+
+/* SOBRE */
+.sobre {
+    padding: 4rem 0;
+    background: #e7e7e7;
+}
+
+.titulo-centro {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: #dadada;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: #dbdbdb;
+    margin-bottom: 1rem;
+}
+
+/* DIFERENCIAIS */
+.sobre-diferenciais {
+    background: #dbdbdb;
+    padding: 4rem 1rem;
+}
+
+.diferenciais-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.diferencial {
+    background: #e4e4e4;
+    padding: 2rem;
+    max-width: 280px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.diferencial img {
+    width: 60px;
+    margin: 1rem 0;
+}
+
+/* CTA */
+.sobre-cta {
+    background: #000;
+    color: #ffffff;
+    padding: 4rem 1rem;
+    text-align: center;
+}
+
+.btn-cta {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: #01afa0;
+    color: #ffffff;
+    padding: 0.8rem 2.5rem;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-cta:hover {
+    background: #68c5ff;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #b3b3b3;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    nav {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #000;
+        display: none;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    .menu-button {
+        display: block;
+    }
+}
+
+</style>
+<section class="sobre-diferenciais">
+    <div class="diferenciais-container">
+    <div class="diferencial">
+        <h3>Compra Segura</h3>
+        <img src="img/bolsa-de-compras.png" alt="Ícone de compra segura">
+        <p>Ambiente protegido e dados criptografados.</p>
+    </div>
+
+    <div class="diferencial">
+        <h3>Entrega Rápida</h3>
+        <img src="img/entrega-rapida.png" alt="Ícone de entrega rápida">
+        <p>Logística eficiente para todo o Brasil.</p>
+    </div>
+
+    <div class="diferencial">
+        <h3>Suporte Especializado</h3>
+        <img src="img/especializado.png" alt="Ícone de suporte especializado">
+        <p>Atendimento humano antes e depois da compra.</p>
+    </div>
+</div>
+
+</section>
+
+<section class="sobre-cta">
+    <div class="header-inner-content">
+        <h2>Pronto para comprar com confiança?</h2>
+        <p>Explore nossos produtos e aproveite as melhores ofertas.</p>
+        <a href="produto.html" class="btn-cta">Ver Produtos</a>
+    </div>
+</section>
+
+<script>
+    const menuButton = document.querySelector('.menu-button');
+const nav = document.querySelector('nav');
+
+menuButton.addEventListener('click', () => {
+    nav.classList.toggle('active');
+});
+
+</script>
+
+<footer>
+    <p>&copy; 2023 - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
